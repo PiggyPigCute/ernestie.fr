@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Dictionnaire ernestien</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../global/styles.css">
+</head>
+<body>
+<div class="all">
+  <a class="global-btn back-btn" title="Acceuil" href="../">
+    <img alt="" class="global-btn-icon" src="../imgs/icons/back.svg">
+    <span class="global-btn-label">Accueil</span>
+  </a>
+
+  <header class="hero">
+    <p class="suptitle">DICTIONNAIRE FRANÇAIS ↔ ERNESTIEN</p>
+    <h1>Le Dictionnaire</h1>
+    <p class="subtitle">Vous pouvez rechercher des mots, ou recharger pour voir des mots aléatoires</p>
+    <p class="stats">
+      <span><b id="totalCount">0</b> mots au total</span>
+      <span><b id="filteredCount">0</b> affichés</span>
+      <button id="refreshBtn" title="Recharger le fichier CSV">↻ Recharger</button>
+    </p>
+  </header>
+
+  <div class="toolbar">
+    <div class="search-wrap">
+      <input id="searchInput" type="text" placeholder="Recherche en français, ernestien, ou par la description" autocomplete="off" disabled>
+    </div>
+    <div class="scope-toggle" id="scopeToggle">
+      <button data-scope="all" class="active">TOUT</button>
+      <button data-scope="fr">FR</button>
+      <button data-scope="ens">ENS</button>
+      <button data-scope="desc">ÉTYM.</button>
+    </div>
+  </div>
+
+  <div class="content">
+    <!-- <aside class="thumb-index" id="thumbIndex"></aside> -->
+    <main class="results" id="results">
+      <div class="loading">Chargement...</div>
+    </main>
+  </div>
+
+  <button class="load-more" id="loadMoreBtn" hidden>Afficher 50 mots de plus</button>
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
