@@ -288,6 +288,17 @@ h1,h2,h3{
   text-transform: uppercase;
   color: rgba(246,239,226,.55);
 }
+.footer-credit{
+  margin-top: 14px;
+  font-family: var(--body);
+  font-size: .85rem;
+  line-height: 1.7;
+  color: rgba(246,239,226,.55);
+}
+.footer-credit a{
+  color: inherit;
+  text-decoration: underline;
+}
 
 /* RESPONSIVE */
 @media (max-width: 720px){
