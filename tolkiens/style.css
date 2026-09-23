@@ -47,5 +47,9 @@ body{
 }
 
 .text-link{
-  color: var(--violet-deep);
+  color: 800080;
+}
+
+.text-link:hover{
+  color: var(--violet-deep)
 }
