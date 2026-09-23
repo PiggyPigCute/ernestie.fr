@@ -46,9 +46,6 @@ body{
   margin: 0 0 1.1em;
 }
 
-/* Instagram */
-.tk-footer{
-  display: flex;
-  justify-content: center;
-  margin-top: 36px;
+.text-link{
+  color: var(--violet-deep);
 }
